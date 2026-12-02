@@ -96,7 +96,7 @@
     "ti-dip-outline"
    ],
    "uncertainty": "about 1 %",
-   "notes": "Two 20-pin ICs give 601.3 and 603.0 px/in along the rows (median 602.1). Photographs show more than one revision of this board (numbers 85-2577-1 and 85-2874-1 are both seen); the revision of the drawing sheet was not recorded, so confirm the revision before relying on this size. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+   "notes": "Two 20-pin ICs give 601.3 and 603.0 px/in along the rows (median 602.1). Photographs show this board under two part numbers (85-2577-1 and 85-2874-1); which one the drawing sheet shows was not recorded, and whether the layout or size differs between them has not been tested. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
    "id": "B07",

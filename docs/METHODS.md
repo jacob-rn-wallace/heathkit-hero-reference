@@ -8,7 +8,7 @@ The manual set includes component-side X-ray drawings of the printed-circuit boa
 1. Several ICs on each board have their pad centres marked by hand; a per-IC fit gives pixels per inch along and across the rows.
 2. The median along-row scale is applied to the board outline, marked as the centre of the thin black outline stroke (the drawings carry a heavier shadow stroke on the right and bottom, which is ignored).
 3. The spread between ICs on one board (0.2 to 1 % on most boards; one IC on the display drawing is 2.7 % off, and a fold crease lowers one reading on the main drive drawing) is the main uncertainty. Differences between the black outline layer and the grey copper layer have not been excluded below about 1 %.
-All results are tier C. A board of a later revision (for example 85-2815-1 or 85-2874-1) is a different board and is not covered by these drawings.
+All results are tier C. Photographs also show boards with later part numbers (for example 85-2815-1 and 85-2874-1) from other units. Whether their layout or size differs from these drawings has not been tested, so photographs of those boards are not used to check these sizes.
 
 ## Checks
 - One face-on photograph of an open chassis with the arm drive and main drive boards side by side agrees with the ratio of their X-ray sizes to within 1 % (0.998 +- 0.010).
