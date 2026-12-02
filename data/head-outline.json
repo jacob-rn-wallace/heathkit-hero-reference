@@ -21,7 +21,7 @@
     "photogrammetry"
    ],
    "uncertainty": "+-3 % scale, +-3 mm position",
-   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board. End vertex: a third-party 3D model puts the two end vertices HV01 and HV10 about 25 mm farther apart; unresolved."
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board. End vertex: a third-party 3D model puts the two end vertices HV01 and HV10 about 25 mm farther apart on each side (corner span about 205 mm against 154 mm here); consistent across photographs in both sets, cause unknown."
   },
   {
    "id": "HV02",
@@ -201,7 +201,7 @@
     "photogrammetry"
    ],
    "uncertainty": "+-3 % scale, +-3 mm position",
-   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board. End vertex: a third-party 3D model puts the two end vertices HV01 and HV10 about 25 mm farther apart; unresolved."
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board. End vertex: a third-party 3D model puts the two end vertices HV01 and HV10 about 25 mm farther apart on each side (corner span about 205 mm against 154 mm here); consistent across photographs in both sets, cause unknown."
   }
  ]
 }

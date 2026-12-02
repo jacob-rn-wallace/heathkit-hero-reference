@@ -10,5 +10,5 @@ Exports done: `data/stated-dimensions.json`, `data/part-sizes.json`, `data/board
 
 ## Open work
 - Add a JSON schema or validation script for the `data/` tables.
-- Resolve the end-shape disagreement between the head plate outline and a third-party 3D model, and publish further boards when they have an independent check.
+- Find the cause of the end-shape difference between the head plate outline and a third-party 3D model (real in both sets photograph by photograph), and publish further boards when they have an independent check.
 - Add orthographic diagrams generated only from our own exported coordinates.
