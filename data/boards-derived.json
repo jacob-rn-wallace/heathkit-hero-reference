@@ -118,6 +118,44 @@
    "notes": "Three ICs give 601.5 to 606.2 px/in (median 603.5). Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
+   "id": "B08",
+   "group": "pcb",
+   "feature": "I/O board outline, width x height as drawn",
+   "value_as_given": "7.958 x 6.778 in",
+   "value_mm": [
+    202.1,
+    172.2
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet3",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "Two 20-pin ICs give 602.0 and 603.0 px/in along the rows (median 602.5). The board number and revision were not recorded. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B09",
+   "group": "pcb",
+   "feature": "CPU board outline, width x height as drawn",
+   "value_as_given": "7.957 x 5.758 in",
+   "value_mm": [
+    202.1,
+    146.3
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet2",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "One 40-pin and two 24-pin ICs give 603.1, 603.2 and 602.4 px/in along the rows (median 603.1); their row spacing is 0.600 in. The sheet has a faint fold crease near the left side. The board number and revision were not recorded. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
    "id": "B03",
    "group": "head",
    "feature": "key pitch of the hex keypad (square grid, from the display board key footprints)",
