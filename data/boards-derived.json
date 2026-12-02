@@ -58,7 +58,7 @@
     "ti-dip-outline"
    ],
    "uncertainty": "0.5 to 1 %",
-   "notes": "Four 6-pin ICs give 597.8 to 603.3 px/in (median 602.0). Relative size to B05 checked once in a face-on photograph: ratio 0.998 +- 0.010. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+   "notes": "Four 6-pin ICs give 597.8 to 603.3 px/in (median 602.0). Relative size to B05 checked once in a face-on photograph: ratio 0.998 +- 0.010. A later-numbered board (85-2815-1) has the same layout as the drawing (0.7 mm rms). Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
    "id": "B05",
@@ -96,7 +96,7 @@
     "ti-dip-outline"
    ],
    "uncertainty": "about 1 %",
-   "notes": "Two 20-pin ICs give 601.3 and 603.0 px/in along the rows (median 602.1). Photographs show this board under two part numbers (85-2577-1 and 85-2874-1); which one the drawing sheet shows was not recorded, and whether the layout or size differs between them has not been tested. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+   "notes": "Two 20-pin ICs give 601.3 and 603.0 px/in along the rows (median 602.1). Photographs show this board under two part numbers (85-2577-1 and 85-2874-1); which one the drawing sheet shows was not recorded, but component and connector positions in photographs of both agree with the drawing to about 1 mm (as fractions of the board), so the number change did not move components. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
    "id": "B07",
