@@ -77,7 +77,7 @@
     "ti-dip-outline"
    ],
    "uncertainty": "about 1 %",
-   "notes": "ICs give 594.9 to 605.6 px/in (median 603.2); the lowest lies on a fold crease in the sheet. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+   "notes": "ICs give 594.9 to 605.6 px/in (median 603.2); the lowest lies on a fold crease in the sheet. A later-numbered main drive board (85-2790-1) has a visibly different component layout and proportions and is not covered by this size. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
    "id": "B06",
