@@ -1,5 +1,7 @@
-# Requests for the private research repository
+# Requests and notes
 
-Write here anything this repository needs from upstream: a missing fact, a suspected error, or a wording problem in a generated file. One entry each: date, what, why, what you saw. The author carries this file to the session that owns the research; entries are removed here once they have been handled and exported.
+Open questions about the published data: a missing fact, a suspected error, or a wording problem. One entry each: date, what, why, what was seen. Entries are removed once handled.
 
-(none yet)
+## Open items already known
+- 2026-12-02: gripper opening conflicts between two manuals (rows E05 and E06). Needs a measurement of a real unit or a third primary source.
+- 2026-12-02: no stated sizes exist for any printed-circuit board; all board values are derived (tier C).

@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "title": "Nominal part sizes from the Heath parts lists and callouts on the Illustration Booklet drawings",
+ "units": "millimetres unless kind says otherwise",
+ "rows": [
+  {
+   "id": "P01",
+   "group": "head",
+   "feature": "sonar tube (Heath 236-549, quantity 2), length",
+   "value_as_given": "6 in long",
+   "value_mm": 152.4,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm p.161"
+   ],
+   "uncertainty": "nominal part size",
+   "notes": "Nominal size from a parts list, not a measurement of the installed part. Tube diameter is not stated there."
+  },
+  {
+   "id": "P02",
+   "group": "head",
+   "feature": "rubber grommet (Heath 73-180), outer diameter",
+   "value_as_given": "1-1/4 in O.D.",
+   "value_mm": 31.75,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm p.161"
+   ],
+   "uncertainty": "nominal part size",
+   "notes": "Nominal parts-list size."
+  },
+  {
+   "id": "P03",
+   "group": "head",
+   "feature": "rubber grommet (Heath 73-183, quantity 2), outer diameter",
+   "value_as_given": "1-1/2 in O.D.",
+   "value_mm": 38.1,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm p.161"
+   ],
+   "uncertainty": "nominal part size",
+   "notes": "Nominal parts-list size. Their use (probably sonar transducer mounts) is our inference, not stated."
+  },
+  {
+   "id": "P04",
+   "group": "head",
+   "feature": "round spacer (Heath 255-49, quantity 4)",
+   "value_as_given": "5/16 in",
+   "value_mm": 7.94,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm p.161"
+   ],
+   "uncertainty": "nominal part size",
+   "notes": "The list does not say whether 5/16 in is the length or the diameter."
+  },
+  {
+   "id": "P05",
+   "group": "head",
+   "feature": "threaded spacer (Heath 255-103, quantity 4)",
+   "value_as_given": "6-32 x 5/16 in",
+   "value_mm": 7.94,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm p.161"
+   ],
+   "uncertainty": "nominal part size",
+   "notes": "Thread 6-32; length 5/16 in."
+  },
+  {
+   "id": "P06",
+   "group": "head",
+   "feature": "hex threaded spacer (Heath 255-724)",
+   "value_as_given": "6-32 x 7/8 in",
+   "value_mm": 22.23,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm p.161"
+   ],
+   "uncertainty": "nominal part size",
+   "notes": "Thread 6-32; length 7/8 in."
+  },
+  {
+   "id": "P16",
+   "group": "all",
+   "feature": "fastener thread sizes used: 4-40, 6-32, 8-32, 10-32, 1/2-13; lengths 1/8 in to 2-1/2 in",
+   "value_as_given": "as listed",
+   "value_mm": null,
+   "kind": "designation",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-asm",
+    "et18-arm"
+   ],
+   "uncertainty": "nominal",
+   "notes": "Thread designations are stated; body dimensions of each come from the thread standards, not from the manuals."
+  },
+  {
+   "id": "D01",
+   "group": "base",
+   "feature": "spacing of foam-tape strips on the inside rear surface of the battery holder",
+   "value_as_given": "2-5/8 in and 2-5/8 in between strips; a further 4-3/16 in dimension",
+   "value_mm": 66.7,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-ib p.17 (Detail 13-2G)"
+   ],
+   "uncertainty": "as printed",
+   "notes": "Two spacings of 66.7 mm and a further 106.4 mm; which edges the 4-3/16 in dimension spans is not fully clear on the drawing."
+  },
+  {
+   "id": "D02",
+   "group": "torso",
+   "feature": "door: position of cable clip DC measured from the door top edge",
+   "value_as_given": "3-1/8 in",
+   "value_mm": 79.4,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-ib p.22 (Pictorial 14-3)"
+   ],
+   "uncertainty": "as printed",
+   "notes": "A placement callout, not an envelope size."
+  },
+  {
+   "id": "D03",
+   "group": "torso",
+   "feature": "door: cable clip DC to the hinge-side edge",
+   "value_as_given": "2 in",
+   "value_mm": 50.8,
+   "kind": "length",
+   "status": "stated",
+   "tier": "B",
+   "source": [
+    "et18-ib p.22 (Pictorial 14-3)"
+   ],
+   "uncertainty": "as printed",
+   "notes": "A placement callout, not an envelope size."
+  }
+ ]
+}

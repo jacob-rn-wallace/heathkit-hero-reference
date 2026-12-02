@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "title": "Dimensions printed in the Heath manuals",
+ "units": "millimetres unless kind says otherwise",
+ "rows": [
+  {
+   "id": "E01",
+   "group": "body",
+   "feature": "overall height, with accessories (stated as a maximum)",
+   "value_as_given": "20 in (50.8 cm)",
+   "value_mm": 508.0,
+   "kind": "length",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.8"
+   ],
+   "uncertainty": "upper bound as stated",
+   "notes": "Printed together with the diameter as a maximum envelope, so it is a limit and not a nominal size. Not used as a fit constraint."
+  },
+  {
+   "id": "E02",
+   "group": "body",
+   "feature": "overall diameter (stated as a maximum)",
+   "value_as_given": "18 in (45.7 cm)",
+   "value_mm": 457.2,
+   "kind": "length",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.8"
+   ],
+   "uncertainty": "upper bound as stated",
+   "notes": "The printed metric figure is 45.7 cm; 18 in is 457.2 mm exactly. A maximum envelope; what sets it is not identified."
+  },
+  {
+   "id": "E03",
+   "group": "body",
+   "feature": "minimum turning radius",
+   "value_as_given": "12 in (30.5 cm)",
+   "value_mm": 304.8,
+   "kind": "length",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.8"
+   ],
+   "uncertainty": "none stated",
+   "notes": "Printed metric 30.5 cm; 12 in is 304.8 mm."
+  },
+  {
+   "id": "E04",
+   "group": "arm",
+   "feature": "gripper extension travel",
+   "value_as_given": "5 in (12.7 cm)",
+   "value_mm": 127.0,
+   "kind": "length",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.7",
+    "et18-arm p.63"
+   ],
+   "uncertainty": "none stated",
+   "notes": "The two manuals agree."
+  },
+  {
+   "id": "E05",
+   "group": "arm",
+   "feature": "gripper opening (Arm Manual value)",
+   "value_as_given": "3-3/4 in (9.53 cm)",
+   "value_mm": 95.25,
+   "kind": "length",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-arm p.63"
+   ],
+   "uncertainty": "none stated",
+   "notes": "CONFLICTS with E06 (6.35 mm apart). Unresolved: do not use either as a design value."
+  },
+  {
+   "id": "E06",
+   "group": "arm",
+   "feature": "gripper opening (Technical Manual value)",
+   "value_as_given": "3-1/2 in (9 cm)",
+   "value_mm": 88.9,
+   "kind": "length",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.7"
+   ],
+   "uncertainty": "none stated",
+   "notes": "CONFLICTS with E05. A thesis from 1985 also gives 3.5 in, which is a secondary source repeating one of the two."
+  },
+  {
+   "id": "E07",
+   "group": "body",
+   "feature": "weight, with accessories",
+   "value_as_given": "39 lb (17.6 kg)",
+   "value_mm": null,
+   "kind": "mass",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.8"
+   ],
+   "uncertainty": "none stated",
+   "notes": "A mass, not a length (17.6 kg). For sanity checks only."
+  },
+  {
+   "id": "E08",
+   "group": "arm",
+   "feature": "weight",
+   "value_as_given": "3 lb (1.7 kg)",
+   "value_mm": null,
+   "kind": "mass",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-arm p.63"
+   ],
+   "uncertainty": "none stated",
+   "notes": "A mass, not a length (1.7 kg)."
+  },
+  {
+   "id": "E09",
+   "group": "arm",
+   "feature": "joint ranges: turret 350 deg, shoulder 150 deg, wrist pivot 180 deg (+-90), wrist rotate 350 deg; head 350 deg",
+   "value_as_given": "as listed",
+   "value_mm": null,
+   "kind": "angle",
+   "status": "stated",
+   "tier": "A",
+   "source": [
+    "et18-tech p.7",
+    "et18-arm p.63"
+   ],
+   "uncertainty": "none stated",
+   "notes": "Angles, not lengths."
+  }
+ ]
+}

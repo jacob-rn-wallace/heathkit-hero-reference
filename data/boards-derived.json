@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "title": "Printed-circuit board outlines and key pitch derived from the X-ray drawings",
+ "units": "millimetres unless kind says otherwise",
+ "rows": [
+  {
+   "id": "B01",
+   "group": "pcb",
+   "feature": "sonar transmit board outline, width x height as drawn",
+   "value_as_given": "3.483 x 4.520 in",
+   "value_mm": [
+    88.5,
+    114.8
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet1",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "Scale 603.7 px/in from two ICs that agree to 0.2 %. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B02",
+   "group": "pcb",
+   "feature": "display board outline, width x height as drawn",
+   "value_as_given": "8.611 x 4.799 in",
+   "value_mm": [
+    218.7,
+    121.9
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-1.5 %",
+   "notes": "Scale 600.8 px/in from three ICs, one of which reads 2.7 % low. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B04",
+   "group": "pcb",
+   "feature": "arm drive board (revision 85-2591-1) outline, width x height as drawn",
+   "value_as_given": "6.749 x 2.858 in",
+   "value_mm": [
+    171.4,
+    72.6
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet2",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "0.5 to 1 %",
+   "notes": "Four 6-pin ICs give 597.8 to 603.3 px/in (median 602.0). Relative size to B05 checked once in a face-on photograph: ratio 0.998 +- 0.010. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B05",
+   "group": "pcb",
+   "feature": "main drive board (revision 85-2566-1) outline, width x height as drawn",
+   "value_as_given": "4.487 x 3.521 in",
+   "value_mm": [
+    114.0,
+    89.4
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet3",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "ICs give 594.9 to 605.6 px/in (median 603.2); the lowest lies on a fold crease in the sheet. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B06",
+   "group": "pcb",
+   "feature": "sense board outline, width x height as drawn",
+   "value_as_given": "6.031 x 3.535 in",
+   "value_mm": [
+    153.2,
+    89.8
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet1",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "Two 20-pin ICs give 601.3 and 603.0 px/in along the rows (median 602.1). Photographs show more than one revision of this board (numbers 85-2577-1 and 85-2874-1 are both seen); the revision of the drawing sheet was not recorded, so confirm the revision before relying on this size. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B07",
+   "group": "pcb",
+   "feature": "power supply board outline, width x height as drawn",
+   "value_as_given": "3.999 x 6.043 in",
+   "value_mm": [
+    101.6,
+    153.5
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet3",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "Three ICs give 601.5 to 606.2 px/in (median 603.5). Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B03",
+   "group": "head",
+   "feature": "key pitch of the hex keypad (square grid, from the display board key footprints)",
+   "value_as_given": "about 0.76 in",
+   "value_mm": 19.3,
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.4 mm (about 2 %)",
+   "notes": "From the display board drawing at the same scale as B02. The drawing alone suggests the row pitch is about 1.8 % larger than the column pitch, but a near top-down photograph gives a square grid to about 1 %, so one pitch is given. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  }
+ ]
+}

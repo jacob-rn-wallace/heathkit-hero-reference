@@ -1,17 +1,14 @@
-# Handoff (scaffolded 2026-11-28)
+# Handoff (updated 2026-12-02)
 
 Read `CLAUDE.md` first (rules).
 
 ## How this repository works
-This is the public face of a private research project (`heathkit-hero-private`, same author) documenting the geometry and dimensions of the Heathkit ET-18 HERO-1 robot with strict provenance rules (every number carries source, status, and tier).
+The public face of a research project documenting the geometry and dimensions of the Heathkit ET-18 HERO-1 robot, with strict provenance rules (every number carries source, status, and tier). The research repository `heathkit-hero-private` (same author) and this one are one unit managed by one session; the private repository holds the third-party photographs, manuals and datasheets that cannot be redistributed.
 
 ## Current status
-Skeleton only. No dimensions or sources have been exported from `heathkit-hero-private` yet.
+First export done: `data/stated-dimensions.json`, `data/part-sizes.json`, `data/boards-derived.json`. Methods and sources written.
 
-## Open work once upstream exports land
-- Add a JSON schema or validation script for exported `data/` tables.
-- Add clean orthographic reference diagrams generated strictly from our own exported coordinates (no third-party scans or manuals).
-- Keep `REQUESTS.md` current whenever downstream work exposes missing or conflicting dimensions.
-
-## Style
-Plain statements of what is known, "I don't know" where it is not, source and tier on every number, and no silent assumptions.
+## Open work
+- Add a JSON schema or validation script for the `data/` tables.
+- Publish head plate and further boards when they have an independent check.
+- Add orthographic diagrams generated only from our own exported coordinates.
