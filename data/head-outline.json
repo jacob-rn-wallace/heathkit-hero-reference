@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "title": "Head plate outline vertices (millimetres, in the plate plane)",
+ "units": "millimetres unless kind says otherwise",
+ "rows": [
+  {
+   "id": "HV01",
+   "group": "head",
+   "feature": "head plate outline vertex 1 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = 205, y = 78 mm",
+   "value_mm": [
+    205,
+    78
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board. End vertex: a third-party 3D model puts the two end vertices HV01 and HV10 about 25 mm farther apart; unresolved."
+  },
+  {
+   "id": "HV02",
+   "group": "head",
+   "feature": "head plate outline vertex 2 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = 163, y = 172 mm",
+   "value_mm": [
+    163,
+    172
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV03",
+   "group": "head",
+   "feature": "head plate outline vertex 3 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = -72, y = 172 mm",
+   "value_mm": [
+    -72,
+    172
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV04",
+   "group": "head",
+   "feature": "head plate outline vertex 4 of 10, going round the outline in order (concave corner)",
+   "value_as_given": "x = -135, y = 108 mm",
+   "value_mm": [
+    -135,
+    108
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV05",
+   "group": "head",
+   "feature": "head plate outline vertex 5 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = -163, y = 102 mm",
+   "value_mm": [
+    -163,
+    102
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV06",
+   "group": "head",
+   "feature": "head plate outline vertex 6 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = -163, y = -100 mm",
+   "value_mm": [
+    -163,
+    -100
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV07",
+   "group": "head",
+   "feature": "head plate outline vertex 7 of 10, going round the outline in order (concave corner)",
+   "value_as_given": "x = -134, y = -106 mm",
+   "value_mm": [
+    -134,
+    -106
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV08",
+   "group": "head",
+   "feature": "head plate outline vertex 8 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = -66, y = -174 mm",
+   "value_mm": [
+    -66,
+    -174
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV09",
+   "group": "head",
+   "feature": "head plate outline vertex 9 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = 162, y = -175 mm",
+   "value_mm": [
+    162,
+    -175
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board."
+  },
+  {
+   "id": "HV10",
+   "group": "head",
+   "feature": "head plate outline vertex 10 of 10, going round the outline in order (convex corner)",
+   "value_as_given": "x = 202, y = -75 mm",
+   "value_mm": [
+    202,
+    -75
+   ],
+   "kind": "point",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 % scale, +-3 mm position",
+   "notes": "Sharp vertex from the intersection of two fitted straight edges (not a rounded corner). Frame: in the plane of the plate, origin at the centroid of the first-pass corner points (near the plate centre), x along the display board x axis and y along its y axis as the board is drawn in the X-ray (x to the right, y down). Vertices are listed in outline order. The plate is the large white plate that carries the display board. End vertex: a third-party 3D model puts the two end vertices HV01 and HV10 about 25 mm farther apart; unresolved."
+  }
+ ]
+}
