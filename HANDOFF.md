@@ -6,9 +6,9 @@ Read `CLAUDE.md` first (rules).
 The public face of a research project documenting the geometry and dimensions of the Heathkit ET-18 HERO-1 robot, with strict provenance rules (every number carries source, status, and tier). The research repository `heathkit-hero-private` (same author) and this one are one unit managed by one session; the private repository holds the third-party photographs, manuals and datasheets that cannot be redistributed.
 
 ## Current status
-First export done: `data/stated-dimensions.json`, `data/part-sizes.json`, `data/boards-derived.json`. Methods and sources written.
+Exports done: `data/stated-dimensions.json`, `data/part-sizes.json`, `data/boards-derived.json`, `data/head-derived.json` (head plate extents, area, tilt and key height). Methods and sources written.
 
 ## Open work
 - Add a JSON schema or validation script for the `data/` tables.
-- Publish head plate and further boards when they have an independent check.
+- Publish the head plate outline coordinates once the end corners are handled, and further boards when they have an independent check.
 - Add orthographic diagrams generated only from our own exported coordinates.

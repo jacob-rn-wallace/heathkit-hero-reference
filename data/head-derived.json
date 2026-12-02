@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "title": "Head plate and display board geometry derived from photographs scaled by the display board X-ray",
+ "units": "millimetres unless kind says otherwise",
+ "rows": [
+  {
+   "id": "H01",
+   "group": "head",
+   "feature": "head plate outline, in-plane extents along the display board axes (width x height)",
+   "value_as_given": "about 368 x 346 mm (14.5 x 13.6 in)",
+   "value_mm": [
+    368,
+    346
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "ti-dip-outline",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 %",
+   "notes": "Ten-vertex outline (8 convex and 2 concave corners); the real corners are rounded, so these are the sharp vertices of fitted edge lines. Repeatable to under 1 % across 21 photographs; an independent 3D model of the head agrees to 2 to 3 % in size and shape (key height differs by about 5 mm). Scale from the display board X-ray (outline and key grid scaled by DIP lead pitch, uncertainty 1.5 to 2 %); pinhole camera model with no lens-distortion term; key height not measured directly. The plate is taken to be the large white plate that carries the display board; its part number is not stated here because it is only inferred from appearance."
+  },
+  {
+   "id": "H01a",
+   "group": "head",
+   "feature": "head plate area",
+   "value_as_given": "about 1147 cm2",
+   "value_mm": null,
+   "kind": "area",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-5 %",
+   "notes": "Area of the ten-vertex outline in the plate plane. Scale from the display board X-ray (outline and key grid scaled by DIP lead pitch, uncertainty 1.5 to 2 %); pinhole camera model with no lens-distortion term; key height not measured directly. The plate is taken to be the large white plate that carries the display board; its part number is not stated here because it is only inferred from appearance."
+  },
+  {
+   "id": "H01b",
+   "group": "head",
+   "feature": "head plate largest vertex-to-vertex distance",
+   "value_as_given": "about 427 mm (16.8 in)",
+   "value_mm": 427,
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet4",
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 %",
+   "notes": "Inside the stated 18 in (457.2 mm) maximum diameter, by about 7 %. Scale from the display board X-ray (outline and key grid scaled by DIP lead pitch, uncertainty 1.5 to 2 %); pinhole camera model with no lens-distortion term; key height not measured directly. The plate is taken to be the large white plate that carries the display board; its part number is not stated here because it is only inferred from appearance."
+  },
+  {
+   "id": "H02",
+   "group": "head",
+   "feature": "tilt of the display board relative to the head plate",
+   "value_as_given": "about 9.1 degrees (about the board short axis)",
+   "value_mm": null,
+   "kind": "angle",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "photogrammetry"
+   ],
+   "uncertainty": "+-1 degree",
+   "notes": "Leave-one-photo-out 9.0 to 9.2 degrees; 8.5 to 9.9 degrees over key heights 25 to 35 mm; the plate is flat to 0.7 mm rms."
+  },
+  {
+   "id": "H03",
+   "group": "head",
+   "feature": "height of the key tops above the display board PCB",
+   "value_as_given": "about 31 mm",
+   "value_mm": 31,
+   "kind": "length",
+   "status": "derived",
+   "tier": "D",
+   "source": [
+    "photogrammetry"
+   ],
+   "uncertainty": "+-3 mm",
+   "notes": "Found as the key height with the lowest solve error; includes switch stems and key wobble of about 1 mm. Not measured directly."
+  }
+ ]
+}

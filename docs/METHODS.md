@@ -14,8 +14,11 @@ All results are tier C. A board of a later revision (for example 85-2815-1 or 85
 - One face-on photograph of an open chassis with the arm drive and main drive boards side by side agrees with the ratio of their X-ray sizes to within 1 % (0.998 +- 0.010).
 - Overall height and diameter are stated maxima from the manual and are held out of every fit.
 
+## Head plate from photographs
+The display board's X-ray outline and key grid (scaled as above) serve as the metric reference in ordinary photographs of open units. For each photograph the camera position and focal length are solved from the marked board corners and the 17 key tops (the key tops stand above the board by an unknown height that is found as the value with the lowest solve error). The head plate outline is then marked as ten straight edges in each photograph, fitted as lines in the plate plane, and the vertices are the intersections of adjacent lines. 21 photographs were used; leaving out any one photograph moves the extents by 1 to 2 mm. The limits are the reference scale (1.5 to 2 %), the camera model (no lens distortion), the key height, and the plate's identity, which is assumed from appearance. An independent 3D model of the head agrees to 2 to 3 % in size and shape, but how that model was dimensioned is not known, so it is a cross-check and not a measurement.
+
 ## What is not published yet
-The head plate outline and the keypad geometry from photogrammetry, and several smaller boards, have no independent check yet. They stay unpublished until they have one or until the limits are stated plainly with them.
+The head plate outline coordinates (the end corners are rounded on the real plate and need separate handling), several smaller boards, and the arm have no independent check yet.
 
 ## Uncertainty
 Uncertainty is our estimate of the likely error at 1:1, not a published tolerance. Each row says what it rests on.
