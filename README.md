@@ -21,7 +21,7 @@ The goal is accuracy: every number carries where it comes from, how it was obtai
 Each row has `id`, `group`, `feature`, `value_as_given`, `value_mm` (a number, a pair, or null for masses and angles), `kind`, `status`, `tier`, `source`, `uncertainty` and `notes`. Schema version 1; fields are added, not renamed.
 
 ## Status
-First export 2026-12-02: stated dimensions, nominal part sizes and six board outlines. Second export 2026-12-02: head plate extents, area, tilt and key height (tier C and D). Third export 2026-12-02: the head plate outline vertices. Fourth export 2026-12-02: the I/O and CPU board outlines (eight board outlines in all). Fifth export 2026-12-02: mounting hole positions and the edge-margin rule. Sixth export 2026-12-02: the sonar receive, pendant and motion board outlines (eleven board outlines in all). Not yet published: the speech board and the arm.
+First export 2026-12-02: stated dimensions, nominal part sizes and six board outlines. Second export 2026-12-02: head plate extents, area, tilt and key height (tier C and D). Third export 2026-12-02: the head plate outline vertices. Fourth export 2026-12-02: the I/O and CPU board outlines (eight board outlines in all). Fifth export 2026-12-02: mounting hole positions and the edge-margin rule. Sixth export 2026-12-02: the sonar receive, pendant and motion board outlines (eleven board outlines in all). Seventh export 2026-12-02: the speech board outline (from photographs, no X-ray exists). Not yet published: the arm.
 
 ## Licence
 - **Data and documentation** (everything under `data/` and `docs/`, and the text files in the root): [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt). Credit `heathkit-hero-reference (unofficial)`.

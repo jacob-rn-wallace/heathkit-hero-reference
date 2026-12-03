@@ -156,6 +156,25 @@
    "notes": "One 40-pin and two 24-pin ICs give 603.1, 603.2 and 602.4 px/in along the rows (median 603.1); their row spacing is 0.600 in. The sheet has a faint fold crease near the left side. The board number and revision were not recorded. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
+   "id": "B13",
+   "group": "pcb",
+   "feature": "speech board outline, width x height (no X-ray drawing exists)",
+   "value_as_given": "about 101 x 63 mm (3.98 x 2.48 in)",
+   "value_mm": [
+    101,
+    63
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "photogrammetry",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-2 %",
+   "notes": "From two photographs of a unit with the board numbered 85-2694-2: the size is bracketed between 99 and 103 mm wide and 62 and 64.4 mm tall by two routes (the lead pitch of its two ICs, 0.100 in, and the plane of a neighbouring board of known size). The upper figure assumes the board stands as far from the camera as that neighbour, the lower one that the lead tips lie in the board plane; the middle value is given."
+  },
+  {
    "id": "B10",
    "group": "pcb",
    "feature": "sonar receive board outline, width x height as drawn",
