@@ -156,6 +156,63 @@
    "notes": "One 40-pin and two 24-pin ICs give 603.1, 603.2 and 602.4 px/in along the rows (median 603.1); their row spacing is 0.600 in. The sheet has a faint fold crease near the left side. The board number and revision were not recorded. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   },
   {
+   "id": "B10",
+   "group": "pcb",
+   "feature": "sonar receive board outline, width x height as drawn",
+   "value_as_given": "3.986 x 2.003 in",
+   "value_mm": [
+    101.2,
+    50.9
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet1",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "One 16-pin IC (U1102) gives 604.1 px/in along the rows, so there is no spread between ICs to judge it by. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B11",
+   "group": "pcb",
+   "feature": "teaching pendant board outline (L-shaped), extents width x height",
+   "value_as_given": "3.773 x 1.522 in",
+   "value_mm": [
+    95.8,
+    38.7
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet1",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "Six outer corners; edge lengths clockwise from the top-left corner: 3.759, 1.522, 2.154, 0.584, 1.598 and 0.920 in (95.5, 38.7, 54.7, 14.8, 40.6 and 23.4 mm). One 14-pin IC (U901) gives 601.4 px/in along the rows, so there is no spread between ICs to judge it by. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
+   "id": "B12",
+   "group": "pcb",
+   "feature": "motion board outline, width x height as drawn",
+   "value_as_given": "3.938 x 3.005 in",
+   "value_mm": [
+    100.0,
+    76.3
+   ],
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-motion",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "about 1 %",
+   "notes": "Two ICs give 606.8 and 611.1 px/in along the rows (median 608.9). This board comes from a separate drawing, not one of the four sheets, and its scan scale differs from the sheets by about 1 %. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+  },
+  {
    "id": "B03",
    "group": "head",
    "feature": "key pitch of the hex keypad (square grid, from the display board key footprints)",
