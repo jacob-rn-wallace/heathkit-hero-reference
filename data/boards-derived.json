@@ -245,7 +245,7 @@
     "ti-dip-outline"
    ],
    "uncertainty": "+-0.4 mm (about 2 %)",
-   "notes": "From the display board drawing at the same scale as B02. The drawing alone suggests the row pitch is about 1.8 % larger than the column pitch, but a near top-down photograph gives a square grid to about 1 %, so one pitch is given. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
+   "notes": "From the display board drawing at the same scale as B02. The drawing alone suggests the row pitch is about 1.8 % larger than the column pitch, but a near top-down photograph gives a square grid to about 1 %, so one pitch is given. Fitting the whole key grid to 17 photographs prefers a scale of 0.997 +- 0.01 relative to this pitch (about 19.25 mm), and a separate 3D model of the head prefers 0.992 (about 19.1 mm): both agree with the drawing to within 1 %. Scale from the 0.100 in lead pitch of through-hole DIP ICs on the same drawing; the outline is the centre of the thin black outline stroke."
   }
  ]
 }
