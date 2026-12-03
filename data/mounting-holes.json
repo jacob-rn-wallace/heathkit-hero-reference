@@ -1,0 +1,295 @@
+{
+ "schema": 1,
+ "title": "Mounting hole positions and the edge-margin rule, derived from the X-ray drawings",
+ "units": "millimetres unless kind says otherwise",
+ "rows": [
+  {
+   "id": "M00",
+   "group": "pcb",
+   "feature": "mounting hole centre distance from the nearest board edge (all eight measured boards)",
+   "value_as_given": "about 0.237 in (6.0 mm)",
+   "value_mm": 6.0,
+   "kind": "length",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheets",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.5 mm (one standard deviation of 30 values; mean good to about 0.1 mm)",
+   "notes": "30 hole-to-edge distances on eight boards (mean 0.237 in, median 0.233 in, range 0.196 to 0.294 in). Not a quarter inch (6.35 mm); could be 6 mm or 15/64 in (5.95 mm), which the data cannot separate. Holes are not at the nearest edge on one side of the I/O board (its lower holes sit about 1.2 in above the bottom edge)."
+  },
+  {
+   "id": "M-sonar-tx",
+   "group": "pcb",
+   "feature": "sonar transmit board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     5.5,
+     6.2
+    ],
+    [
+     82.3,
+     5.8
+    ],
+    [
+     82.8,
+     108.9
+    ],
+    [
+     5.9,
+     108.8
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-sonar-tx",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-display",
+   "group": "pcb",
+   "feature": "display board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "6 holes",
+   "value_mm": [
+    [
+     6.4,
+     6.3
+    ],
+    [
+     9.3,
+     19.8
+    ],
+    [
+     104.0,
+     20.0
+    ],
+    [
+     103.7,
+     102.0
+    ],
+    [
+     8.6,
+     101.7
+    ],
+    [
+     5.5,
+     114.9
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-display",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-arm-drive",
+   "group": "pcb",
+   "feature": "arm drive board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     5.8,
+     5.7
+    ],
+    [
+     165.7,
+     5.6
+    ],
+    [
+     165.6,
+     67.1
+    ],
+    [
+     5.8,
+     67.2
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-arm-drive",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-main-drive",
+   "group": "pcb",
+   "feature": "main drive board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     5.7,
+     6.2
+    ],
+    [
+     107.9,
+     6.1
+    ],
+    [
+     108.2,
+     83.4
+    ],
+    [
+     6.0,
+     83.7
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-main-drive",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-sense",
+   "group": "pcb",
+   "feature": "sense board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     5.1,
+     6.2
+    ],
+    [
+     145.6,
+     6.4
+    ],
+    [
+     145.6,
+     82.7
+    ],
+    [
+     5.7,
+     76.1
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-sense",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-power-supply",
+   "group": "pcb",
+   "feature": "power supply board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     5.8,
+     5.9
+    ],
+    [
+     95.4,
+     6.2
+    ],
+    [
+     89.0,
+     147.6
+    ],
+    [
+     6.1,
+     147.8
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-power-supply",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-io",
+   "group": "pcb",
+   "feature": "I/O board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     5.7,
+     6.0
+    ],
+    [
+     196.4,
+     5.7
+    ],
+    [
+     196.4,
+     140.4
+    ],
+    [
+     5.8,
+     140.5
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-io",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  },
+  {
+   "id": "M-cpu",
+   "group": "pcb",
+   "feature": "CPU board: mounting hole centres, each [x, y] from the top-left outline corner",
+   "value_as_given": "4 holes",
+   "value_mm": [
+    [
+     6.0,
+     6.1
+    ],
+    [
+     195.6,
+     6.8
+    ],
+    [
+     195.9,
+     141.1
+    ],
+    [
+     5.3,
+     141.3
+    ]
+   ],
+   "kind": "points",
+   "status": "derived",
+   "tier": "C",
+   "source": [
+    "xray-sheet-cpu",
+    "ti-dip-outline"
+   ],
+   "uncertainty": "+-0.7 mm per coordinate",
+   "notes": "Board frame as the board is drawn in the X-ray (x along the top edge, y down). Hole centres marked by hand on the drawing; scale from the IC lead pitch as for the outline rows."
+  }
+ ]
+}

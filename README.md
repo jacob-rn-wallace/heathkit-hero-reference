@@ -10,6 +10,7 @@ The goal is accuracy: every number carries where it comes from, how it was obtai
 | `data/stated-dimensions.json` | Dimensions printed in the manuals (envelope, travel, joint ranges, masses). |
 | `data/part-sizes.json` | Nominal part sizes from parts lists, and placement callouts on booklet drawings. |
 | `data/boards-derived.json` | Board outlines and key pitch derived from the X-ray drawings (tier C). |
+| `data/mounting-holes.json` | Mounting hole centres for eight boards and the edge-margin rule (holes about 6 mm from the board edge; tier C). |
 | `data/head-outline.json` | The ten outline vertices of the head plate (millimetres, in the plate plane; tier C). |
 | `data/head-derived.json` | Head plate extents, area, tilt and key height from photographs (tier C and D). |
 | `docs/TIERS.md` | What the status words (`stated`, `derived`, `inferred`, `unknown`) and the tiers (`A` to `D`) mean. |
@@ -20,7 +21,7 @@ The goal is accuracy: every number carries where it comes from, how it was obtai
 Each row has `id`, `group`, `feature`, `value_as_given`, `value_mm` (a number, a pair, or null for masses and angles), `kind`, `status`, `tier`, `source`, `uncertainty` and `notes`. Schema version 1; fields are added, not renamed.
 
 ## Status
-First export 2026-12-02: stated dimensions, nominal part sizes and six board outlines. Second export 2026-12-02: head plate extents, area, tilt and key height (tier C and D). Third export 2026-12-02: the head plate outline vertices. Fourth export 2026-12-02: the I/O and CPU board outlines (eight board outlines in all). Not yet published: the sonar receive, pendant, motion and speech boards, and the arm.
+First export 2026-12-02: stated dimensions, nominal part sizes and six board outlines. Second export 2026-12-02: head plate extents, area, tilt and key height (tier C and D). Third export 2026-12-02: the head plate outline vertices. Fourth export 2026-12-02: the I/O and CPU board outlines (eight board outlines in all). Fifth export 2026-12-02: mounting hole positions and the edge-margin rule. Not yet published: the sonar receive, pendant, motion and speech boards, and the arm.
 
 ## Licence
 - **Data and documentation** (everything under `data/` and `docs/`, and the text files in the root): [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt). Credit `heathkit-hero-reference (unofficial)`.
